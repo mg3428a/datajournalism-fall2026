@@ -10,5 +10,10 @@ I opened the CSV in Excel, turned on filters, filtered Status to Under Council R
 I opened the CSV in Excel, turned on filters, filtered Status to Under Congressional Review, and filtered the Business column to TRUE. Then I read the record count at the bottom of Excel, which was 3. The Business chart's Under Congressional Review bar shows 3, so the numbers match.
 
 
+Myy flow chart is file upload: IMG_3491.HEIC
+
+
 My disclosure: I used Codex to write and edit portions of this assignment.
+
+
 
